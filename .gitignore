@@ -1,0 +1,18 @@
+# Compiled class files
+out/
+
+# Database files
+*.db
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Downloaded JARs (optional, if you want to download them fresh)
+# lib/*.jar
